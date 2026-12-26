@@ -1,0 +1,10 @@
+# python -m pip install -r requirements.txt
+streamlit
+pandas
+numpy
+duckdb
+plotly
+matplotlib
+seaborn
+jupyter
+ipykernel
