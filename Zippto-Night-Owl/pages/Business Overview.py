@@ -156,7 +156,7 @@ FROM all_delivered_orders
 
 st.dataframe(
     timestamp_check,
-    use_container_width=True,
+    use_container_width="stretch",
     hide_index=True
 )
 
@@ -296,7 +296,7 @@ fig_period = px.pie(
     color="Period"
 )
 
-st.plotly_chart(fig_period, use_container_width=True)
+st.plotly_chart(fig_period, use_container_width="stretch")
 
 
 # --------------------------------------------------
