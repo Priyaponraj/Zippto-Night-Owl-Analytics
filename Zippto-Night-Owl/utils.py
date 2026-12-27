@@ -6,7 +6,7 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent / "data" / "cleaned"
 
-LAUNCH_DATE = "2026-09-28"
+LAUNCH_DATE = "2026-03-08"
 NIGHT_START_HOUR = 0      # 00:00
 NIGHT_END_HOUR = 4        # 03:59 (Night Owl window is 4 hours)
 GROSS_MARGIN = 0.22
