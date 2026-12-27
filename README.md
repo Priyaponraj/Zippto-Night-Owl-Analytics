@@ -9,7 +9,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 ## 🔗 Live Links
 
 * **Live Streamlit Dashboard:** [Zippto Night Owl Analytics](https://zippto-night-owl-analytics-du5pfffv5g365udghm2qnc.streamlit.app/)
-* **CFO MEMO:** [Zippto Night Owl Analytics CFO MEMO](https://drive.google.com/file/d/12WA2hxfpmbsCYVDpEsl-58VHSa_dlmYU/view?usp=sharing)
+* **CFO MEMO:** [Zippto Night Owl Analytics CFO MEMO](https://drive.google.com/file/d/1hq6S9zu0gAKeudWR6RpgGpygtVgFrN49/view?usp=sharing)
 * **GitHub Repository:** [Priyaponraj/Zippto-Night-Owl-Analytics](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics)
 
 ---
@@ -32,7 +32,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ## ❓ The 12 Business Questions Answered
 
-#  ## [📊 Business Question ](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics/blob/main/Zippto-Night-Owl/zippto_order_clean_night_analysis.ipynb)
+### [📊 Business Question ](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics/blob/main/Zippto-Night-Owl/zippto_order_clean_night_analysis.ipynb)
 
 1. How many delivered orders are there after cleaning (all 16 weeks)? 
 2. Net GMV (`GMV − Refunds`) by city since launch, ranked 
