@@ -9,6 +9,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 ## 🔗 Live Links
 
 * **Live Streamlit Dashboard:** [Zippto Night Owl Analytics](https://zippto-night-owl-analytics-du5pfffv5g365udghm2qnc.streamlit.app/)
+* **CFO MEMO:** [Zippto Night Owl Analytics CFO MEMO](https://drive.google.com/file/d/12WA2hxfpmbsCYVDpEsl-58VHSa_dlmYU/view?usp=sharing)
 * **GitHub Repository:** [Priyaponraj/Zippto-Night-Owl-Analytics](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics)
 
 ---
