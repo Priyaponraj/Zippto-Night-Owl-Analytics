@@ -114,12 +114,14 @@ Deployment: Streamlit Community Cloud
 Bash
 1. Clone the repository
 git clone [https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git)
+
+
 cd Zippto-Night-Owl-Analytics/Zippto-Night-Owl
 
- 2. Install dependencies
+ 3. Install dependencies
 pip install -r requirements.txt
 
-3. Launch the Streamlit app
+4. Launch the Streamlit app
 streamlit run app.py
 
 
