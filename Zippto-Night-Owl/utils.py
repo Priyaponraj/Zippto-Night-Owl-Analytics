@@ -14,11 +14,19 @@ PACKAGING_COST = 7.0
 NIGHT_STORE_COST = 2300.0
 
 
+def _parse_dates(series: pd.Series) -> pd.Series:
+    """Safely parse dates across Windows/Linux locales and strip timezones."""
+    parsed = pd.to_datetime(series, format="mixed", dayfirst=True, errors="coerce")
+    if parsed.dt.tz is not None:
+        parsed = parsed.dt.tz_localize(None)
+    return parsed
+
+
 @st.cache_data
 def load_orders():
     df = pd.read_csv(DATA_DIR / "orders_clean.csv")
-    df["created_at"] = pd.to_datetime(df["created_at"], errors="coerce")
-    df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
+    df["created_at"] = _parse_dates(df["created_at"])
+    df["order_date"] = _parse_dates(df["order_date"])
     df["hour"] = df["created_at"].dt.hour
     df["day_of_week"] = df["created_at"].dt.day_name()
     df["month"] = df["created_at"].dt.strftime("%Y-%m")
@@ -35,7 +43,7 @@ def load_orders():
 @st.cache_data
 def load_customers():
     df = pd.read_csv(DATA_DIR / "customers_cleaned.csv")
-    df["signup_date"] = pd.to_datetime(df["signup_date"], errors="coerce")
+    df["signup_date"] = _parse_dates(df["signup_date"])
     df["signup_month"] = df["signup_date"].dt.strftime("%Y-%m")
     return df
 
@@ -78,7 +86,8 @@ def load_enriched():
     ).round(2)
 
     # Only delivered, post-launch orders used for performance metrics
-    df["is_post_launch"] = df["created_at"] >= pd.Timestamp(LAUNCH_DATE)
+    launch_ts = pd.Timestamp(LAUNCH_DATE)
+    df["is_post_launch"] = df["created_at"] >= launch_ts
     df["is_delivered"] = df["status_clean"] == "DELIVERED"
 
     return df
