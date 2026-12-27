@@ -13,7 +13,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ---
 
-## 📊 Business Rules & Definitions
+## * **📊 Business Rules & Definitions ** [📊 Business Rules & Definitions]()
 
 | Metric / Rule | Definition |
 | :--- | :--- |
@@ -31,113 +31,23 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ## ❓ The 12 Business Questions Answered
 
-| # | Business Question | Key Finding / Output |
-| :- | :--- | :--- |
-| 1 | How many delivered orders are there after cleaning (all 16 weeks)? |  316981 |
-| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked | city
-Bengaluru    32123772.0
-Mumbai       29164027.0
-Gurugram     17017373.0
-Hyderabad    16815853.0 |
-| 3 | Share of orders since launch that are night orders (%) | *16.89 %* |
-| 4 | Average order value (GMV) of night and day orders since launch | *night
-False    575.30
-True     475.08* |
-| 5 | On-time % (delivered within promised minutes) for night and day orders | *night
-False    66.58 %
-True     80.31%* |
-| 6 | Contribution margin per order for night and day orders since launch (incl. fixed store cost) | *night: -21.52 | day: 97.17
-   refunds deducted, night: -34.44 | day: 86.76* |
-| 7 | Which city has the most negative contribution margin per night order? | *Add city name & ₹* |
-| 8 | Night repeat rate (% of night customers with 2+ orders since launch) | *Add %* |
-| 9 | Refund rate (refunded GMV as % of GMV) for night and day orders | *Add Night vs. Day %* |
-| 10 | How many duplicate order rows did you remove? | *Add count* |
-| 11 | How many raw rows have timestamps in UTC? | *Add count* |
-| 12 | Free-delivery experiment: night orders per user (treatment vs. control) & % lift | *Add values & lift %* |
+| # | Business Question 
+| :- | 
+| 1 | How many delivered orders are there after cleaning (all 16 weeks)? 
+| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked 
+| 3 | Share of orders since launch that are night orders (%) 
+| 4 | Average order value (GMV) of night and day orders since launch 
+| 5 | On-time % (delivered within promised minutes) for night and day orders 
+| 6 | Contribution margin per order for night and day orders since launch (incl. fixed store cost)
+| 7 | Which city has the most negative contribution margin per night order? 
+| 8 | Night repeat rate (% of night customers with 2+ orders since launch)
+| 9 | Refund rate (refunded GMV as % of GMV) for night and day orders 
+| 10 | How many duplicate order rows did you remove? 
+| 11 | How many raw rows have timestamps in UTC? 
+| 12 | Free-delivery experiment: night orders per user (treatment vs. control) & % lift
 
 ---
-❓ The 12 Business Questions
 
-#
-
-Business Question
-
-Result
-
-1
-
-How many delivered orders remain after cleaning?
-
-316981
-
-2
-
-What is net GMV by city since launch, ranked?
-
-city 
-Bengaluru    32123772.0 
-Mumbai       29164027.0 
-Gurugram     17017373.0 Hyderabad    16815853.0
-
-3
-
-What percentage of orders since launch are night orders?
-
-Pending
-
-4
-
-What is the average order value for night vs. day?
-
-Pending
-
-5
-
-What is the on-time delivery percentage for night vs. day?
-
-Pending
-
-6
-
-What is contribution margin per order for night vs. day?
-
-Pending
-
-7
-
-Which city has the most negative night contribution margin?
-
-Pending
-
-8
-
-What percentage of night customers place at least two night orders?
-
-Pending
-
-9
-
-What is the refund rate for night vs. day?
-
-Pending
-
-10
-
-How many duplicate order rows were removed?
-
-Pending
-
-11
-
-How many raw rows contain UTC timestamps?
-
-Pending
-
-12
-
-What is the free-delivery experiment's impact on night orders per assigned user?
-
-Pending
 ## 🗂️ Project Structure
 
 ```text
@@ -166,29 +76,31 @@ Zippto-Night-Owl-Analytics/
         ├── Refund Analysis.py
         └── Rider Analytics.py
 
+## 📑 Dashboard Pages
 
-📑 Dashboard Pages
-Overview (app.py) – Headline KPIs, launch timeline, and high-level Night vs. Day comparison.
+1. Overview (app.py) – Headline KPIs, launch timeline, and high-level Night vs. Day comparison.
 
-Night vs Day Performance – Order volume share, AOV, delivery speed, and peak-hour trends.
+2. Night vs Day Performance – Order volume share, AOV, delivery speed, and peak-hour trends.
 
-Profitability Analysis – Unit economics, order contribution waterfall, and fixed night store cost impact.
+3. Profitability Analysis – Unit economics, order contribution waterfall, and fixed night store cost impact.
 
-City Performance – City-wise Net GMV, order mix, and night contribution margin across Bengaluru, Gurugram, Hyderabad, and Mumbai.
+4. City Performance – City-wise Net GMV, order mix, and night contribution margin across Bengaluru, Gurugram, Hyderabad, and Mumbai.
 
-Free Delivery Experiment – A/B test evaluation comparing treatment vs. control night orders per user and lift %.
+5. Free Delivery Experiment – A/B test evaluation comparing treatment vs. control night orders per user and lift %.
 
-Customer Analytics – Repeat ordering behavior, retention cohorts, and habit formation.
+6. Customer Analytics – Repeat ordering behavior, retention cohorts, and habit formation.
 
-Delivery Performance – On-time % vs. promised minutes and delay patterns.
+7. Delivery Performance – On-time % vs. promised minutes and delay patterns.
 
-Refund Analysis – Refund rates and refunded GMV share across night and day orders.
+8. Refund Analysis – Refund rates and refunded GMV share across night and day orders.
 
-Rider Analytics – Active riders (238), average orders per rider, hourly rider cost, and top-rider late %.
+9. Rider Analytics – Active riders (238), average orders per rider, hourly rider cost, and top-rider late %.
 
-Business Recommendations – Executive summary and actionable CFO recommendations.
+10. Business Recommendations – Executive summary and actionable CFO recommendations.
 
-🛠️ Tech Stack
+
+## 🛠️ Tech Stack
+
 Language: Python 3.10+
 
 Data Cleaning & Analysis: Pandas, NumPy, Jupyter Notebook
@@ -197,51 +109,22 @@ Visualization & App: Streamlit, Plotly
 
 Deployment: Streamlit Community Cloud
 
-🚀 Run the Project Locally
 
-1. Clone the repository
+## 🚀 Run Locally
+Bash
+# 1. Clone the repository
+git clone [https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git)
+cd Zippto-Night-Owl-Analytics/Zippto-Night-Owl
 
-git clone https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git
-
-2. Navigate to the project directory
-
-cd Zippto-Night-Owl-Analytics
-
-3. Create a virtual environment
-
-python -m venv venv
-
-4. Activate the environment
-
-Windows:
-
-venv\Scripts\activate
-
-5. Install dependencies
-
+# 2. Install dependencies
 pip install -r requirements.txt
 
-6. Launch the dashboard
-
+# 3. Launch the Streamlit app
 streamlit run app.py
 
-📌 Expected Business Outcomes
 
-The analysis is designed to help Zippto:
-
-Identify whether late-night operations are financially sustainable.
-
-Understand city-level profitability differences.
-
-Improve night-time delivery efficiency.
-
-Identify customer retention opportunities.
-
-Evaluate whether free delivery increases order activity.
-
-Optimize store and rider operating costs.
-
-Make evidence-based decisions about Night Owl expansion.
-
-👤 Author
+## 👤 Author
 Priya Darshini P
+
+* **GitHub:** [GitHub](https://github.com/Priyaponraj)
+* **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/priyadarshiniponraj15)
