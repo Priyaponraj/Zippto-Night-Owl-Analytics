@@ -1,6 +1,6 @@
 # 🦉 Zippto Night Owl Analytics
 
-**Are late-night orders making or losing money?**
+**Are late-night orders making or losing money?** 
 
 Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM delivery window (**Night Owl**) across 4 cities (**Bengaluru, Gurugram, Hyderabad, Mumbai**) 8 weeks ago, while randomly waiving the delivery fee for half of users. The CFO thinks nights burn cash; Growth says they build a habit. This project analyzes ~300,000 orders over 16 weeks (along with customer, store, rider, cost, and experiment data) to settle the debate with data.
 
@@ -112,14 +112,14 @@ Deployment: Streamlit Community Cloud
 
 ## 🚀 Run Locally
 Bash
-# 1. Clone the repository
+1. Clone the repository
 git clone [https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics.git)
 cd Zippto-Night-Owl-Analytics/Zippto-Night-Owl
 
-# 2. Install dependencies
+ 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Launch the Streamlit app
+3. Launch the Streamlit app
 streamlit run app.py
 
 
