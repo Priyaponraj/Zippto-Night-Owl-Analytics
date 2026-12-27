@@ -13,7 +13,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ---
 
-## [📊 Business Rules & Definitions](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics/blob/main/Zippto-Night-Owl/zippto_order_clean_night_analysis.ipynb)
+## 📊 Business Rules & Definitions
 
 | Metric / Rule | Definition |
 | :--- | :--- |
@@ -31,7 +31,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ## ❓ The 12 Business Questions Answered
 
-#  Business Question 
+#  ## [📊 Business Question ](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics/blob/main/Zippto-Night-Owl/zippto_order_clean_night_analysis.ipynb)
 
 1. How many delivered orders are there after cleaning (all 16 weeks)? 
 2. Net GMV (`GMV − Refunds`) by city since launch, ranked 
@@ -75,7 +75,7 @@ Zippto-Night-Owl-Analytics/
         ├── Profitability Analysis.py
         ├── Refund Analysis.py
         └── Rider Analytics.py
-
+```
 ## 📑 Dashboard Pages
 
 1. Overview (app.py) – Headline KPIs, launch timeline, and high-level Night vs. Day comparison.
