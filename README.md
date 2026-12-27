@@ -13,7 +13,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ---
 
-## * **📊 Business Rules & Definitions ** [📊 Business Rules & Definitions]()
+## [📊 Business Rules & Definitions](https://github.com/Priyaponraj/Zippto-Night-Owl-Analytics/blob/main/Zippto-Night-Owl/zippto_order_clean_night_analysis.ipynb)
 
 | Metric / Rule | Definition |
 | :--- | :--- |
@@ -31,20 +31,20 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 
 ## ❓ The 12 Business Questions Answered
 
-| # | Business Question 
-| :- | 
-| 1 | How many delivered orders are there after cleaning (all 16 weeks)? 
-| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked 
-| 3 | Share of orders since launch that are night orders (%) 
-| 4 | Average order value (GMV) of night and day orders since launch 
-| 5 | On-time % (delivered within promised minutes) for night and day orders 
-| 6 | Contribution margin per order for night and day orders since launch (incl. fixed store cost)
-| 7 | Which city has the most negative contribution margin per night order? 
-| 8 | Night repeat rate (% of night customers with 2+ orders since launch)
-| 9 | Refund rate (refunded GMV as % of GMV) for night and day orders 
-| 10 | How many duplicate order rows did you remove? 
-| 11 | How many raw rows have timestamps in UTC? 
-| 12 | Free-delivery experiment: night orders per user (treatment vs. control) & % lift
+#  Business Question 
+
+1. How many delivered orders are there after cleaning (all 16 weeks)? 
+2. Net GMV (`GMV − Refunds`) by city since launch, ranked 
+3. Share of orders since launch that are night orders (%) 
+4. Average order value (GMV) of night and day orders since launch 
+5. On-time % (delivered within promised minutes) for night and day orders 
+6. Contribution margin per order for night and day orders since launch (incl. fixed store cost)
+7. Which city has the most negative contribution margin per night order? 
+8. Night repeat rate (% of night customers with 2+ orders since launch)
+9. Refund rate (refunded GMV as % of GMV) for night and day orders 
+10. How many duplicate order rows did you remove? 
+11. How many raw rows have timestamps in UTC? 
+12. Free-delivery experiment: night orders per user (treatment vs. control) & % lift
 
 ---
 
