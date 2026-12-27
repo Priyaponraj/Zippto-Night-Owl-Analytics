@@ -34,10 +34,12 @@ st.caption(
 # ------------------------------------------------------------------
 # DATA
 # ------------------------------------------------------------------
-all_orders = load_enriched()      # every row (for status mix chart)
-df = load_delivered()             # delivered + post-launch (for KPIs)
+all_orders = load_enriched().copy()      # every row (for status mix & refund rate)
+df = load_delivered().copy()             # delivered + post-launch (for KPIs)
 
 # Make sure date columns are datetime
+all_orders["created_at"] = pd.to_datetime(all_orders["created_at"], errors="coerce")
+all_orders["order_date"] = pd.to_datetime(all_orders["order_date"], errors="coerce")
 df["created_at"] = pd.to_datetime(df["created_at"], errors="coerce")
 df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
 
@@ -75,6 +77,17 @@ if "period" not in df.columns:
         lambda h: "Night" if NIGHT_START_HOUR <= h < NIGHT_END_HOUR else "Day"
     )
 
+# Refund rate on all filtered orders (refunded GMV as % of total GMV)
+status_series = all_orders["status"].astype(str).str.upper().str.strip()
+if "is_refund" in all_orders.columns:
+    refund_mask = all_orders["is_refund"].astype(bool) | (status_series == "REFUNDED")
+else:
+    refund_mask = status_series == "REFUNDED"
+
+total_gmv_all = all_orders["gmv"].sum()
+refunded_gmv_all = all_orders.loc[refund_mask, "gmv"].sum()
+refund_rate = (refunded_gmv_all / total_gmv_all * 100) if total_gmv_all else 0.0
+
 # ------------------------------------------------------------------
 # KPI ROW (split into 2 rows of 3-4 so values never truncate)
 # ------------------------------------------------------------------
@@ -85,7 +98,7 @@ c3.metric("Avg Order Value", f"₹{df['gmv'].mean():,.0f}")
 
 c4, c5, c6, c7 = st.columns(4)
 c4.metric("On-Time %", f"{(~df['is_late']).mean() * 100:.1f}%")
-c5.metric("Refund Rate", f"{df['is_refund'].mean() * 100:.2f}%")
+c5.metric("Refund Rate", f"{refund_rate:.2f}%")
 night_share = (df["period"] == "Night").mean() * 100
 c6.metric("Night Order Share", f"{night_share:.1f}%")
 
@@ -157,7 +170,7 @@ fig = px.bar(nd, x="period", y="Orders", color="period", text="Orders")
 st.plotly_chart(fig, use_container_width=True)
 
 st.caption(
-    "Business Overview uses delivered orders on/after launch — "
+    "Business Overview uses delivered orders on/after launch (Refund Rate uses all filtered orders' GMV) — "
     "consistent with the Night Owl dashboard validation "
     "(Night = 29,343 • Day = 144,383 • Total = 173,726 for the full dataset)."
 )
