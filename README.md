@@ -34,7 +34,7 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 | # | Business Question | Key Finding / Output |
 | :- | :--- | :--- |
 | 1 | How many delivered orders are there after cleaning (all 16 weeks)? |  316981 |
-| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked |  |
+| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked | |
 | 3 | Share of orders since launch that are night orders (%) | *Add %* |
 | 4 | Average order value (GMV) of night and day orders since launch | *Add Night vs. Day ₹* |
 | 5 | On-time % (delivered within promised minutes) for night and day orders | *Add Night vs. Day %* |
