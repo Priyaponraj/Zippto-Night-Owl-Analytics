@@ -34,11 +34,20 @@ Zippto—a 10-minute quick-commerce grocery app—launched a midnight-to-4 AM de
 | # | Business Question | Key Finding / Output |
 | :- | :--- | :--- |
 | 1 | How many delivered orders are there after cleaning (all 16 weeks)? |  316981 |
-| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked | |
-| 3 | Share of orders since launch that are night orders (%) | *Add %* |
-| 4 | Average order value (GMV) of night and day orders since launch | *Add Night vs. Day ₹* |
-| 5 | On-time % (delivered within promised minutes) for night and day orders | *Add Night vs. Day %* |
-| 6 | Contribution margin per order for night and day orders since launch (incl. fixed store cost) | *Add Night vs. Day ₹* |
+| 2 | Net GMV (`GMV − Refunds`) by city since launch, ranked | city
+Bengaluru    32123772.0
+Mumbai       29164027.0
+Gurugram     17017373.0
+Hyderabad    16815853.0 |
+| 3 | Share of orders since launch that are night orders (%) | *16.89 %* |
+| 4 | Average order value (GMV) of night and day orders since launch | *night
+False    575.30
+True     475.08* |
+| 5 | On-time % (delivered within promised minutes) for night and day orders | *night
+False    66.58 %
+True     80.31%* |
+| 6 | Contribution margin per order for night and day orders since launch (incl. fixed store cost) | *night: -21.52 | day: 97.17
+   refunds deducted, night: -34.44 | day: 86.76* |
 | 7 | Which city has the most negative contribution margin per night order? | *Add city name & ₹* |
 | 8 | Night repeat rate (% of night customers with 2+ orders since launch) | *Add %* |
 | 9 | Refund rate (refunded GMV as % of GMV) for night and day orders | *Add Night vs. Day %* |
